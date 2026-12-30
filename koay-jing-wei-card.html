@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#f7f7f5" />
+<title>Koay Jing Wei — Personal Card</title>
+<style>
+  :root{--bg:#f7f7f5;--ink:#111;--muted:#777;--line:#deded9;--white:#fff}
+  *{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:90px}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none} .wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+  header{position:sticky;top:0;z-index:5;background:rgba(247,247,245,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  nav{height:68px;display:flex;align-items:center;justify-content:space-between;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  .brand{font-weight:750;letter-spacing:.12em}.navlinks{display:flex;gap:28px;color:#555}.navlinks a:hover{color:#000}
+  .hero{min-height:calc(100vh - 68px);display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:7vw;padding:80px 0 70px}
+  .eyebrow,.section-kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  h1{font-size:clamp(58px,9vw,126px);line-height:.88;letter-spacing:-.085em;margin:28px 0 26px;font-weight:750}
+  .hero-copy{max-width:530px;font-size:17px;line-height:1.75;color:#555}.hero-meta{display:flex;gap:22px;margin-top:30px;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+  .hero-photo{height:min(68vh,620px);min-height:420px;background:#e7e7e3;position:relative;overflow:hidden}
+  .hero-photo img,.gallery img{width:100%;height:100%;object-fit:cover;display:block}
+  .photo-placeholder{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;color:#777;font-size:12px;letter-spacing:.12em;text-transform:uppercase;line-height:2}
+  .scroll-note{position:absolute;bottom:22px;left:0;right:0;text-align:center;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#777}
+  section{padding:115px 0;border-top:1px solid var(--line)}
+  .section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:30px;margin-bottom:58px}
+  h2{font-size:clamp(38px,6vw,72px);letter-spacing:-.07em;line-height:.95;margin:0;font-weight:700}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:9vw}.about-text{font-size:clamp(20px,2.4vw,29px);line-height:1.45;letter-spacing:-.035em;max-width:570px}
+  .contact-list{border-top:1px solid var(--line)}.contact-row{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid var(--line);font-size:14px}.contact-row span:first-child{color:var(--muted)}.contact-row a{overflow-wrap:anywhere}
+  .experience{border-top:1px solid var(--line)}.job{display:grid;grid-template-columns:150px 1fr;gap:40px;padding:32px 0;border-bottom:1px solid var(--line)}
+  .date{font-size:12px;line-height:1.6;color:var(--muted)}.job h3{font-size:clamp(21px,3vw,30px);letter-spacing:-.04em;margin:0 0 8px}.role{font-size:13px;color:var(--muted);margin-bottom:16px}.job p{font-size:15px;line-height:1.7;color:#555;max-width:700px;margin:0}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px}.gallery figure{margin:0;height:540px;background:#e7e7e3}.gallery figure:first-child{margin-top:70px}.gallery figcaption{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;padding-top:12px}
+  .contact-end{background:#111;color:#fff;padding:100px 0}.contact-end .section-kicker{color:#aaa}.contact-end h2{font-size:clamp(54px,10vw,120px);margin:30px 0 45px}.contact-actions{display:flex;gap:12px;flex-wrap:wrap}.contact-actions a{border:1px solid #666;padding:15px 22px;border-radius:99px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;transition:.2s}.contact-actions a:hover{background:#fff;color:#111;border-color:#fff}
+  footer{background:#111;color:#888;border-top:1px solid #333;padding:22px 0;font-size:11px;letter-spacing:.1em;text-transform:uppercase}.footer-row{display:flex;justify-content:space-between;gap:20px}
+  @media(max-width:760px){.wrap{width:min(100% - 36px,600px)}.navlinks{gap:13px;font-size:10px}.hero{grid-template-columns:1fr;gap:38px;padding:70px 0 55px;min-height:auto}.hero h1{font-size:clamp(58px,16vw,100px)}.hero-photo{height:105vw;min-height:350px;max-height:560px}.hero-copy{font-size:15px}.section-head{display:block;margin-bottom:40px}.section-head .section-kicker{margin-bottom:22px}.about-grid{grid-template-columns:1fr;gap:40px}.job{grid-template-columns:1fr;gap:10px;padding:25px 0}.gallery{grid-template-columns:1fr;gap:30px}.gallery figure,.gallery figure:first-child{height:115vw;max-height:560px;margin:0}.contact-end{padding:80px 0}.footer-row{flex-direction:column}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#top">KJW.</a><div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#photos">Photos</a><a href="#contact">Contact</a></div></nav></header>
+<main id="top">
+  <div class="wrap hero">
+    <div><div class="eyebrow">Personal profile · Penang, Malaysia</div><h1>KOAY<br>JING WEI<span style="font-weight:300">.</span></h1><p class="hero-copy">Computer Science student with experience in event operations, sales, and business development. I enjoy connecting with people and working in collaborative environments.</p><div class="hero-meta"><span>23 years old</span><span>Open to part-time opportunities</span></div></div>
+    <div class="hero-photo"><img src="https://lh3.google.com/u/1/d/1-FjiGNb_sIueynfIdxV36ZMfLSRnICpS=w2148-h1191-iv1?auditContext=prefetch" alt="Portrait of Koay Jing Wei" loading="eager" /></div>
+    <div class="scroll-note">Scroll to explore ↓</div>
+  </div>
+  <section id="about"><div class="wrap"><div class="section-head"><div class="section-kicker">01 / About</div><h2>A little<br>about me.</h2></div><div class="about-grid"><div class="about-text">I’m a university Computer Science student who enjoys meeting people, communicating, and taking on hands-on roles. Through startup, sales, event, and administrative experiences, I’ve developed a flexible and people-oriented approach to work.</div><div class="contact-list"><div class="contact-row"><span>Phone</span><a href="tel:+60124841633">+60 12-484 1633</a></div><div class="contact-row"><span>Email</span><a href="mailto:jwei1erly@gmail.com">jwei1erly@gmail.com</a></div><div class="contact-row"><span>Location</span><span>Penang, Malaysia</span></div></div></div></div></section>
+  <section id="experience"><div class="wrap"><div class="section-head"><div class="section-kicker">02 / Experience</div><h2>Where I’ve<br>contributed.</h2></div><div class="experience">
+    <article class="job"><div class="date">MAY 2026 — NOV 2026</div><div><h3>Digital Penang — SPARK 500</h3><div class="role">Startup Project · Federish Health</div><p>Contributed to a healthcare tech startup through market validation, MVP development, and business pitching, gaining hands-on exposure to both product development and business operations.</p></div></article>
+    <article class="job"><div class="date">OCT 2025 — PRESENT</div><div><h3>Jinson Distribution Sdn Bhd</h3><div class="role">Part-Time · Channel Sales Executive, Penang</div><p>Manage retail sales operations, inventory, and partner relationships across Penang, while coordinating manpower and sales activities for special events.</p></div></article>
+    <article class="job"><div class="date">JAN 2024 — OCT 2024</div><div><h3>Cadenza Music & Performing Art Centre</h3><div class="role">Part-Time · Admin</div><p>Supported daily administration, including student payments and timetable coordination, while communicating with teachers, students, and parents.</p></div></article>
+  </div></div></section>
+  <section id="photos"><div class="wrap"><div class="section-head"><div class="section-kicker">03 / My Photos</div><h2></h2></div><div class="gallery"><figure><img src="https://lh3.google.com/u/1/d/1inIY-ydq_FYSgAbLdbY0VoupLJMHFa9K=w2148-h1191-iv1?auditContext=prefetch" alt="Koay Jing Wei — photo 1" loading="lazy" /><figcaption>PBIM Crew</figcaption></figure><figure><img src="https://lh3.google.com/u/1/d/1HzgZUcFAFYyoMhkNx3mzSMsnGiJQ_4Ia=w2148-h1191-iv1?auditContext=prefetch" alt="Koay Jing Wei — photo 2" loading="lazy" /><figcaption>Self Portrait</figcaption></figure></div></div></section>
+  <section class="contact-end" id="contact"><div class="wrap"><div class="section-kicker">04 / Get in touch</div><h2>LET’S<br>CONNECT.</h2><div class="contact-actions"><a href="mailto:jwei1erly@gmail.com">Email me ↗</a><a href="https://wa.me/60124841633" target="_blank" rel="noopener">WhatsApp ↗</a><a href="tel:+60124841633">Call me ↗</a></div></div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© 2026 Koay Jing Wei</span><span>Simple things, done well.</span></div></footer>
+</body>
+</html>
